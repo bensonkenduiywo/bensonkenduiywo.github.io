@@ -1,0 +1,13 @@
+<!-- Timeline of jobs. Data: _data/experience.yml -->
+<ol class="timeline">
+  {% for job in site.data.experience %}
+  <li>
+    <div class="when">{{ job.years }}</div>
+    <div class="what">
+      <h3>{{ job.role }}</h3>
+      <p class="muted">{{ job.org }} · {{ job.place }}</p>
+      {% if job.points %}<ul>{% for pt in job.points %}<li>{{ pt }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ol>

@@ -1,0 +1,21 @@
+<!--
+  One publication entry. Used by the Publications page.
+  Your name ("Kenduiywo, B.") is shown in bold automatically.
+-->
+{% assign pub = include.pub %}
+<li class="pub" data-search="{{ pub.title | downcase | escape }} {{ pub.authors | downcase | escape }} {{ pub.venue | downcase | escape }} {{ pub.year }}">
+  <p class="pub-title">{{ pub.title }}</p>
+  <p class="pub-authors">{{ pub.authors | replace: "Kenduiywo, B.", "<strong>Kenduiywo, B.</strong>" }}</p>
+  <p class="pub-venue"><em>{{ pub.venue }}</em>{% if pub.year %}, {{ pub.year }}{% endif %}
+    {% if pub.status %}<span class="tag tag-status">{{ pub.status }}</span>{% endif %}
+    {% if pub.note %}<span class="tag tag-note">{{ pub.note }}</span>{% endif %}
+  </p>
+  {% if pub.doi or pub.url or pub.pdf or pub.code %}
+  <p class="pub-links">
+    {% if pub.pdf %}<a class="btn-sm" href="{{ pub.pdf | relative_url }}">PDF</a>{% endif %}
+    {% if pub.doi %}<a class="btn-sm" href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
+    {% if pub.url %}<a class="btn-sm" href="{{ pub.url }}">Link</a>{% endif %}
+    {% if pub.code %}<a class="btn-sm" href="{{ pub.code }}">Code</a>{% endif %}
+  </p>
+  {% endif %}
+</li>

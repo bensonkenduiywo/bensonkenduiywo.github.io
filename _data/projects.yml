@@ -1,0 +1,141 @@
+# =====================================================================
+#  PROJECTS  —  shown as cards on the Projects page, in this order.
+#  status   : "Ongoing" or "Completed"
+#  role     : your role, e.g. "Principal Investigator"
+#  problem / approach / impact : one or two sentences each
+#  tags     : short keywords shown as small labels
+#  link     : optional web link for the project (leave out if none)
+#  featured : true = also shown on the Home page (keep to 2–3 projects)
+# =====================================================================
+
+- title: "Satellite Data-Based Agricultural Risk Profiling Platform"
+  place: "Rwanda"
+  years: "2026"
+  status: "Completed"
+  role: "Principal Investigator"
+  funder: "Access to Finance Rwanda (USD 170,000)"
+  featured: true
+  problem: >-
+    Lenders lacked reliable information on smallholder farm risk, so credit
+    rarely reached farmers.
+  approach: >-
+    A plot-level decision-support platform fusing radar and optical Earth
+    observation with climate vulnerability, yield estimation, soil health and
+    crop suitability.
+  impact: >-
+    Integrated with Rwanda's Credit Market Infrastructure, handed over to the
+    Rwanda Space Agency and already used by five lending institutions.
+  tags: [Sentinel-1/2, Credit risk, Digital public infrastructure]
+
+- title: "GeoAI crop-type mapping for digital agriculture"
+  place: "Rwanda"
+  years: "2024–2026"
+  status: "Completed"
+  role: "Technical lead"
+  funder: "GIZ support; with MINAGRI, MINICT and the Rwanda Space Agency"
+  featured: true
+  problem: >-
+    The Ministry of Agriculture needed timely, district-level crop statistics.
+  approach: >-
+    Adapted a pretrained geospatial foundation model (Galileo) to multi-source
+    Sentinel-1/2 time series, backed by a field reference campaign in four districts.
+  impact: >-
+    Open crop-type dataset, model and data paper supporting national digital agriculture.
+  tags: [Foundation models, Crop mapping, Open data]
+  link: "https://doi.org/10.1002/gdj3.70097"
+
+- title: "Building Resilience Through Warehouse Receipt System"
+  place: "Kenya"
+  years: "2025–2027"
+  status: "Ongoing"
+  role: "Principal Investigator"
+  funder: "P4G (USD 403,146); with agriBORA"
+  featured: true
+  problem: >-
+    Smallholder farmers lose income to post-harvest losses and poorly timed sales.
+  approach: >-
+    Linking seasonal climate forecasts to post-harvest advisories and warehouse
+    receipt finance.
+  impact: >-
+    Helping farmers store grain safely and sell at better prices; evaluated
+    through baseline and endline farmer surveys.
+  tags: [Climate services, Post-harvest, Agricultural finance]
+
+- title: "Country Profiles to Support Agricultural Adaptation via Carbon Finance"
+  place: "Multi-country"
+  years: "Ongoing"
+  status: "Ongoing"
+  role: "Co-lead, spatial analysis"
+  funder: "Gates Foundation; with The Nature Conservancy"
+  problem: >-
+    Adaptation practices rarely attract carbon finance because their benefits
+    are not quantified.
+  approach: >-
+    Mapping yield benefits, production benefits and avoided losses by practice,
+    including a DSSAT crop-simulation pipeline in R for Rwanda.
+  impact: >-
+    Evidence base for financing adaptation and nature-positive farming.
+  tags: [Carbon finance, DSSAT, Adaptation]
+
+- title: "Climate security in East Africa"
+  place: "Kenya and the Horn of Africa"
+  years: "2022–2024"
+  status: "Completed"
+  role: "East Africa Lead, Climate Security"
+  funder: "CGIAR; HOT participatory-mapping grant (USD 30,000, PI)"
+  problem: >-
+    Governments and humanitarian agencies needed to know where climate stress,
+    resource competition and conflict meet.
+  approach: >-
+    Spatial analysis for the CGIAR Climate Security Observatory, combined with
+    gendered participatory mapping with communities and county governments.
+  impact: >-
+    Evidence that helped bring climate security into Kenya's National Climate
+    Change Action Plan III.
+  tags: [Climate security, Participatory GIS, Policy]
+  link: "https://doi.org/10.1371/journal.pclm.0000746"
+
+- title: "SERVIR Rangeland Decision Support Tool"
+  place: "Kenya and Zambia"
+  years: "Ongoing"
+  status: "Ongoing"
+  role: "Oversight of extension to Zambia"
+  funder: "SERVIR; Water and Soil Accelerator (WASA)"
+  problem: >-
+    Pastoralists and county planners need timely information on rangeland condition.
+  approach: >-
+    Remote-sensing processing pipeline for rangeland monitoring and decision support.
+  impact: >-
+    Tool extended from Kenya to Zambia to serve more pastoral communities.
+  tags: [Rangelands, SERVIR, Decision support]
+
+- title: "Regional maize-yield forecasting (RHEAS)"
+  place: "Kenya, Zambia, Rwanda, Tanzania, Malawi"
+  years: "2021–2022"
+  status: "Completed"
+  role: "Geospatial Data Scientist, RCMRD/SERVIR"
+  problem: >-
+    Food-security early warning needed in-season production estimates.
+  approach: >-
+    Operationalised and calibrated the RHEAS yield-prediction system and
+    developed hybrid Earth observation forecasting models.
+  impact: >-
+    Seasonal forecasts across five countries; published in Heliyon (2024).
+  tags: [Yield forecasting, Early warning]
+
+- title: "Remote sensing for agricultural index insurance"
+  place: "East Africa"
+  years: "2019–2021"
+  status: "Completed"
+  role: "Postdoctoral Fellow, UC Davis"
+  problem: >-
+    Index insurance pays farmers and pastoralists on satellite indices whose
+    quality was rarely tested.
+  approach: >-
+    Evaluated remote-sensing products against independent reference data and
+    built open tools for contract design.
+  impact: >-
+    PLOS ONE (2021) paper, open R tools and Quality Index Insurance
+    Certification training for practitioners.
+  tags: [Index insurance, Evaluation, R]
+  link: "https://doi.org/10.1371/journal.pone.0258215"

@@ -1,0 +1,20 @@
+<!-- One project card (problem → approach → impact). Data: _data/projects.yml -->
+{% assign p = include.project %}
+<article class="card project">
+  <div class="card-meta">
+    <span class="tag {% if p.status == 'Ongoing' %}tag-ongoing{% endif %}">{{ p.status }}</span>
+    <span>{{ p.place }} · {{ p.years }}</span>
+  </div>
+  <h3>{% if p.link %}<a href="{{ p.link }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
+  <p class="muted small">{{ p.role }}{% if p.funder %} · {{ p.funder }}{% endif %}</p>
+  {% unless include.short %}
+  <dl class="pai">
+    <dt>Problem</dt><dd>{{ p.problem }}</dd>
+    <dt>Approach</dt><dd>{{ p.approach }}</dd>
+    <dt>Impact</dt><dd>{{ p.impact }}</dd>
+  </dl>
+  {% else %}
+  <p>{{ p.impact }}</p>
+  {% endunless %}
+  {% if p.tags %}<p class="tags">{% for t in p.tags %}<span class="tag tag-soft">{{ t }}</span>{% endfor %}</p>{% endif %}
+</article>

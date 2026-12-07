@@ -1,0 +1,68 @@
+# =====================================================================
+#  PROFESSIONAL EXPERIENCE  —  newest first.
+#  Used on the "Teaching & Experience" page and the CV page.
+#  points: a short list of achievements (one line each)
+# =====================================================================
+
+- role: "Spatial Data Scientist"
+  org: "Alliance of Bioversity International & CIAT, Africa Hub"
+  place: "Nairobi, Kenya"
+  years: "Nov 2024 – Present"
+  points:
+    - "Principal Investigator: Warehouse Receipt System, Kenya (P4G, USD 403,146) and Agricultural Risk Profiling Platform, Rwanda (USD 170,000)."
+    - "Technical lead for GeoAI crop-type mapping in Rwanda with MINAGRI, MINICT and the Rwanda Space Agency."
+    - "Co-lead of practice-level yield-benefit and avoided-loss mapping for carbon finance for adaptation."
+    - "Oversaw extension of the SERVIR Rangeland Decision Support Tool to Zambia; coordinated regional capacity strengthening for the Global Center on Adaptation."
+
+- role: "Data Scientist & East Africa Lead, Climate Security"
+  org: "Alliance of Bioversity International & CIAT, Africa Hub"
+  place: "Nairobi, Kenya"
+  years: "Dec 2022 – Nov 2024"
+  points:
+    - "Led the regional climate security workstream; supervised seven staff."
+    - "Evidence contributed to climate security in Kenya's National Climate Change Action Plan III."
+    - "Principal Investigator, Humanitarian OpenStreetMap Team participatory-mapping grant (USD 30,000)."
+
+- role: "Geospatial Data Scientist"
+  org: "RCMRD / SERVIR East & Southern Africa"
+  place: "Nairobi, Kenya"
+  years: "Nov 2021 – Dec 2022"
+  points:
+    - "Operationalised RHEAS maize-yield forecasting in five countries; built Google Earth Engine crop-mapping workflows."
+    - "Led consultations and policy dialogues on agricultural data standards and gender-inclusive index insurance."
+
+- role: "Postdoctoral Fellow"
+  org: "University of California, Davis"
+  place: "Davis, USA"
+  years: "May 2019 – May 2021"
+  points:
+    - "Remote-sensing methods and open R tools for index-insurance design and evaluation."
+
+- role: "Lecturer / Researcher; Postgraduate Coordinator (2016–2021)"
+  org: "Jomo Kenyatta University of Agriculture and Technology (JKUAT)"
+  place: "Juja, Kenya"
+  years: "Aug 2012 – 2021"
+  points:
+    - "Supervised more than 25 postgraduate researchers; led postgraduate curriculum review."
+    - "Led a radar forest-monitoring pipeline under the Forest2020 partnership."
+
+- role: "PhD Researcher"
+  org: "Technische Universität Darmstadt"
+  place: "Darmstadt, Germany"
+  years: "Apr 2014 – Sep 2016"
+  points:
+    - "Dynamic conditional random fields for crop-type mapping from radar time series."
+
+- role: "Consultant"
+  org: "LocateIT Ltd; RCMRD"
+  place: "Nairobi, Kenya"
+  years: "2021"
+  points:
+    - "Forest-loss alerts for Eastern Africa; UAV–Sentinel-2 fusion for crop mapping in Eswatini."
+
+- role: "Remote Sensing Expert & Consultant, SERVIR Africa"
+  org: "RCMRD"
+  place: "Nairobi, Kenya"
+  years: "May 2012 – Sep 2013"
+  points:
+    - "Land-cover method for greenhouse-gas inventories; trained technicians from member states."

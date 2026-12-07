@@ -1,0 +1,9 @@
+<!-- News list. "limit" = how many items to show (Home shows 5). Data: _data/news.yml -->
+<ul class="news">
+  {% for item in site.data.news limit: include.limit %}
+  <li>
+    <time datetime="{{ item.date }}">{{ item.date | date: "%b %Y" }}</time>
+    <div>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' }}</div>
+  </li>
+  {% endfor %}
+</ul>

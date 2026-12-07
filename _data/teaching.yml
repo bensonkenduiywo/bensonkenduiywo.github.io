@@ -1,0 +1,50 @@
+# =====================================================================
+#  TEACHING, TRAINING AND MENTORING  —  shown on the Teaching page.
+#  To add an item, copy one block and edit it.
+# =====================================================================
+
+- title: "University teaching and postgraduate coordination"
+  where: "JKUAT, Kenya"
+  years: "2012–2021"
+  text: >-
+    Lecturer in geomatic engineering and geospatial information systems.
+    As Postgraduate Coordinator (2016–2021) I led postgraduate curriculum
+    review and built a database to track student research progress.
+
+- title: "Postgraduate supervision and mentoring"
+  where: "JKUAT and partner institutions"
+  years: "2012–present"
+  text: >-
+    Supervised more than 25 postgraduate researchers to completion, on topics
+    including deep learning for plant-disease detection, maize-yield
+    estimation, burnt-area detection, soil mapping, water resources and
+    spatial epidemiology.
+
+- title: "Land-cover mapping and remote sensing training"
+  where: "Government agencies and partners in Eastern and Southern Africa"
+  years: "2012–present"
+  text: >-
+    Training courses on land-cover mapping approaches, radar remote sensing
+    and greenhouse-gas inventory mapping for technical staff from RCMRD
+    member states and national institutions.
+
+- title: "Early warning and climate risk insurance"
+  where: "Global Center on Adaptation, Africa Adaptation Initiative"
+  years: "Recent"
+  text: >-
+    Coordinated regional capacity strengthening on inclusive early-warning
+    systems and agricultural risk-insurance mechanisms.
+
+- title: "Quality Index Insurance Certification"
+  where: "UC Davis and SERVIR E&SA"
+  years: "2019–2022"
+  text: >-
+    Led training workshops on assessing the quality of index-insurance
+    products; supported two MSc students through a SERVIR–UC Davis scholarship.
+
+- title: "R and radar remote sensing clinics"
+  where: "JKUAT"
+  years: "2016–2021"
+  text: >-
+    Hands-on clinics for academic staff and students in R programming and
+    synthetic aperture radar (SAR) processing.

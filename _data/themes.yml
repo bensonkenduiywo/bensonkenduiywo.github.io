@@ -1,0 +1,23 @@
+# =====================================================================
+#  RESEARCH THEMES  —  shown at the top of the Projects page.
+# =====================================================================
+
+- title: "GeoAI for agriculture"
+  text: >-
+    Foundation models, transfer learning and radar time series for crop-type
+    mapping and yield estimation where labelled data are scarce.
+
+- title: "Climate risk and finance"
+  text: >-
+    Earth observation evidence for index insurance, credit risk, warehouse
+    receipts and carbon finance for adaptation.
+
+- title: "Climate, peace and security"
+  text: >-
+    Spatial and participatory analysis of where climate stress, natural
+    resources and conflict interact, and how to act on it.
+
+- title: "Landscapes and environment"
+  text: >-
+    Forests, mangroves, rangelands, land cover and soils, from emissions
+    inventories to decision-support tools.

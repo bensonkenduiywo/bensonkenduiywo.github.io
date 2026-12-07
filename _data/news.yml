@@ -1,0 +1,47 @@
+# =====================================================================
+#  NEWS  —  newest item at the TOP.
+#  To add news: copy the 3 lines of one item, paste them at the top,
+#  and edit. The Home page shows the 5 newest; the News page shows all.
+#  You can use Markdown in "text", e.g. [link text](https://...)
+# =====================================================================
+
+- date: 2026-11-30
+  text: >-
+    Our **satellite-based agricultural risk-profiling platform** for Rwanda was
+    handed over to the Rwanda Space Agency. It is integrated with the national
+    Credit Market Infrastructure and already used by five lending institutions.
+
+- date: 2026-10-01
+  text: >-
+    New data paper in the *Geoscience Data Journal*:
+    [a GeoAI crop-type dataset of four food-basket crops in Rwanda](https://doi.org/10.1002/gdj3.70097).
+
+- date: 2026-09-01
+  text: Started an MBA in Strategic Management at the Open University of Kenya.
+
+- date: 2026-04-15
+  text: >-
+    New paper in *PLOS Climate* on
+    [local expert perceptions of climate security hotspots using participatory mapping](https://doi.org/10.1371/journal.pclm.0000746).
+
+- date: 2025-05-01
+  text: >-
+    Started as Principal Investigator of *Building Resilience Through Warehouse
+    Receipt System* in Kenya (P4G-funded).
+
+- date: 2025-01-15
+  text: >-
+    Released the [Galileo pretrained remote-sensing model for Rwanda crop-type
+    classification](https://hdl.handle.net/10568/178176) and the
+    [ground reference dataset](https://doi.org/10.7910/DVN/O7IDTD).
+
+- date: 2024-06-01
+  text: Named one of the *Geospatial World 50 Rising Stars* (2024).
+
+- date: 2023-12-05
+  text: >-
+    Spoke at the COP28 Kenya Pavilion on Earth observation-based maize-yield
+    forecasting for food-security early warning.
+
+- date: 2023-09-05
+  text: Panellist at the Africa Climate Summit, Nairobi.

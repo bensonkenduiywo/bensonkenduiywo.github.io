@@ -1,0 +1,490 @@
+# =====================================================================
+#  PUBLICATIONS
+#  Each entry starts with "- title:". To add one, copy an existing entry,
+#  paste it at the top of the right category, and edit the values.
+#
+#  category  : journal | review | conference | report | data | thesis
+#              (decides which section of the Publications page it appears in)
+#  status    : leave out for published work, or write e.g. "Under review"
+#  authors   : write your own name exactly as "Kenduiywo, B." so it is bolded
+#  doi       : just the DOI (e.g. 10.1371/journal.pone.0258215), no https://
+#  url       : any web link (used when there is no DOI)
+#  pdf, code : optional links; a button appears only if you fill them in
+#  note      : optional short highlight, e.g. an award
+# =====================================================================
+
+# ---------------- Under review ---------------------------------------
+- title: "Transfer learning for in-season and out-of-season crop type mapping in Kenya"
+  authors: "Kimeli, D., Kenduiywo, B."
+  venue: "Discover Earth Observation"
+  year: 2026
+  category: review
+  status: "Under review"
+
+- title: "Beyond training: Building capacity for inclusive early warning and climate risk insurance in Africa"
+  authors: "Kenduiywo, B., Grossi, A. S., Wahome, A., Segnon, A. C., Ouedraogo, M., Kariuki, R., Shitote, C., Mvuyibwami, P., Ghosh, A."
+  venue: "Frontiers in Sustainable Food Systems"
+  year: 2026
+  category: review
+  status: "Under review"
+
+- title: "Gendered determinants of climate information services access and development outcomes among smallholder farmers in Kenya's Great Rift Valley"
+  authors: "Ngetich, F. K., Kiboi, M., Ng'etich, O. K., Kenduiywo, B., Kiai, W., Zeila, A., Musafiri, C. M."
+  venue: "Climate Services"
+  year: 2026
+  category: review
+  status: "Under review"
+
+# ---------------- Journal articles -----------------------------------
+- title: "Supporting digital agriculture through GeoAI: A crop type dataset of four food basket crops in Rwanda"
+  authors: "Kenduiywo, B., Sande, S., Wahome, A., Chemut, J., Tesire, A., Ishimwe, S., Hategekimana, Y., Ndung'u, L., Rademacher, G., Ghosh, A."
+  venue: "Geoscience Data Journal 13(4), e70097"
+  year: 2026
+  category: journal
+  doi: "10.1002/gdj3.70097"
+
+- title: "Understanding local expert perceptions of climate security hotspots using participatory mapping"
+  authors: "Kenduiywo, B., Korir, V., Chepngetich, B., Villa, V., Belli, A., Sagliocco, L., Pacillo, G., Medina, L., Läderach, P."
+  venue: "PLOS Climate 5(4), 1–24"
+  year: 2026
+  category: journal
+  doi: "10.1371/journal.pclm.0000746"
+
+- title: "Determination of optimal maize unit area of insurance to support agriculture insurance"
+  authors: "Mbaabu, N., Kenduiywo, B."
+  venue: "Journal of Applied Remote Sensing"
+  year: 2025
+  category: journal
+  doi: "10.1117/1.JRS.19.034516"
+
+- title: "Measuring the climate security nexus: The Integrated Climate Security Framework"
+  authors: "Pacillo, G., Medina, L., Liebig, T., Carneiro, B., Schapendonk, F., Craparo, A., Ramirez-Villegas, J., et al., Kenduiywo, B., et al., Läderach, P."
+  venue: "PLOS Climate 3(10), 1–25"
+  year: 2024
+  category: journal
+  doi: "10.1371/journal.pclm.0000280"
+
+- title: "Seasonal maize yield forecasting in South and East African countries using hybrid Earth observation models"
+  authors: "Kenduiywo, B., Miller, S."
+  venue: "Heliyon 10(13)"
+  year: 2024
+  category: journal
+  doi: "10.1016/j.heliyon.2024.e33449"
+
+- title: "A backward regressed capsule neural network for plant leaf disease detection"
+  authors: "Jepkoech, J., Kenduiywo, B., Mugo, D. M., Too, E. C."
+  venue: "Journal of Computer Science 18(9), 821–831"
+  year: 2022
+  category: journal
+  doi: "10.3844/jcssp.2022.821.831"
+
+- title: "Evaluating the quality of remote sensing products for agricultural index insurance"
+  authors: "Kenduiywo, B., Carter, M. R., Ghosh, A., Hijmans, R. J."
+  venue: "PLOS ONE 16, 1–24"
+  year: 2021
+  category: journal
+  doi: "10.1371/journal.pone.0258215"
+
+- title: "Uniting remote sensing, crop modelling and economics for agricultural risk management"
+  authors: "Benami, E., Jin, Z., Carter, M. R., Ghosh, A., Hijmans, R., Hobbs, A., Kenduiywo, B., Lobell, D."
+  venue: "Nature Reviews Earth & Environment 2"
+  year: 2021
+  category: journal
+  doi: "10.1038/s43017-020-00122-y"
+
+- title: "Arabica coffee leaf images dataset for coffee leaf disease detection and classification"
+  authors: "Jepkoech, J., Mugo, D. M., Kenduiywo, B., Too, E. C."
+  venue: "Data in Brief 36, 107142"
+  year: 2021
+  category: journal
+  doi: "10.1016/j.dib.2021.107142"
+
+- title: "The effect of adaptive learning rate on the accuracy of neural networks"
+  authors: "Jepkoech, J., Mugo, D. M., Kenduiywo, B., Too, E. C."
+  venue: "International Journal of Advanced Computer Science and Applications 12(8)"
+  year: 2021
+  category: journal
+  doi: "10.14569/IJACSA.2021.0120885"
+
+- title: "A multimedia web GIS portal for promotion of tourism in Kenya"
+  authors: "Muriuki, C., Kenduiywo, B."
+  venue: "Journal of Geographic Information System 13, 19–35"
+  year: 2021
+  category: journal
+  doi: "10.4236/jgis.2021.131002"
+
+- title: "Mapping mangrove forest using Landsat 8 to support estimation of land-based emissions in Kenya"
+  authors: "Kenduiywo, B., Mutua, F. N., Ngigi, T. G., Waithaka, E. H."
+  venue: "Modeling Earth Systems and Environment 6(3), 1619–1632"
+  year: 2020
+  category: journal
+  doi: "10.1007/s40808-020-00778-x"
+
+- title: "Maize yield estimation in Kenya using MODIS"
+  authors: "Kenduiywo, B., Ghosh, A., Hijmans, R., Ndungu, L."
+  venue: "ISPRS Annals of Photogrammetry, Remote Sensing and Spatial Information Sciences V-3-2020, 477–482"
+  year: 2020
+  category: journal
+  doi: "10.5194/isprs-annals-V-3-2020-477-2020"
+
+- title: "Spatial prediction and mapping of soil pH across a tropical afro-montane landscape"
+  authors: "Odhiambo, B. O., Kenduiywo, B., Were, K."
+  venue: "Applied Geography 114, 102129"
+  year: 2020
+  category: journal
+  doi: "10.1016/j.apgeog.2019.102129"
+
+- title: "Monitoring benthic habitats using Lyzenga model features from Landsat multi-temporal images in Google Earth Engine"
+  authors: "Ahmed, A. F., Mutua, F. N., Kenduiywo, B."
+  venue: "Modeling Earth Systems and Environment"
+  year: 2020
+  category: journal
+  doi: "10.1007/s40808-020-00960-1"
+
+- title: "County level maize yield estimation using artificial neural network"
+  authors: "Mwaura, J. I., Kenduiywo, B."
+  venue: "Modeling Earth Systems and Environment"
+  year: 2020
+  category: journal
+  doi: "10.1007/s40808-020-00943-2"
+
+- title: "Burnt area detection using medium resolution Sentinel-2 and Landsat 8 satellites"
+  authors: "Ongeri, D., Kenduiywo, B."
+  venue: "ISPRS Archives of Photogrammetry, Remote Sensing and Spatial Information Sciences XLIII-B5-2020, 131–137"
+  year: 2020
+  category: journal
+  doi: "10.5194/isprs-archives-XLIII-B5-2020-131-2020"
+
+- title: "A web-based GIS portal for simulating geodetic control networks in the Republic of Kenya"
+  authors: "Ndirangu, D. M., Kenduiywo, B., Waithaka, E. H."
+  venue: "Geodesy and Cartography 46(4), 170–181"
+  year: 2020
+  category: journal
+  doi: "10.3846/gac.2020.11211"
+
+- title: "Assessment of household access to groundwater: A case study of Gilgil Constituency"
+  authors: "Obiero, J. A., Mwaniki, M. W., Kenduiywo, B."
+  venue: "Journal of Geographic Information System 11(3), 293–308"
+  year: 2019
+  category: journal
+  url: "https://www.scirp.org/Journal/PaperInformation.aspx?PaperID=92402"
+
+- title: "Spatial modelling of current and future piped domestic water demand in Athi River Town, Kenya"
+  authors: "Manetu, W. M., Mutua, F., Kenduiywo, B."
+  venue: "Journal of Geographic Information System 11(2), 196–211"
+  year: 2019
+  category: journal
+  doi: "10.4236/jgis.2019.112014"
+
+- title: "Crop type mapping from a sequence of Sentinel-1 images"
+  authors: "Kenduiywo, B., Bargiel, D., Soergel, U."
+  venue: "International Journal of Remote Sensing, 6383–6404"
+  year: 2018
+  category: journal
+  doi: "10.1080/01431161.2018.1460503"
+
+- title: "Higher order dynamic conditional random fields ensemble for crop type classification in radar images"
+  authors: "Kenduiywo, B., Bargiel, D., Soergel, U."
+  venue: "IEEE Transactions on Geoscience and Remote Sensing 55(8)"
+  year: 2017
+  category: journal
+  doi: "10.1109/TGRS.2017.2695326"
+
+- title: "Crime mapping using artificial intelligent agents in Nairobi City County, Kenya"
+  authors: "Mbani, B. O., Odera, P. A., Kenduiywo, B."
+  venue: "Geoinformatics & Geostatistics 5(4)"
+  year: 2017
+  category: journal
+  doi: "10.4172/2327-4581.1000171"
+
+- title: "Comparison of spatial and conventional regression models in determination of trachoma prevalence and associated risk factors"
+  authors: "Kirui, P. K., Kenduiywo, B., Waithaka, E. H."
+  venue: "Geoinformatics & Geostatistics 5(4), 1–5"
+  year: 2017
+  category: journal
+  doi: "10.4172/2327-4581.1000170"
+
+- title: "Estimation of tree distribution and canopy heights in Ifakara, Tanzania using unmanned aerial system (UAS) stereo imagery"
+  authors: "Mweresa, I. A., Odera, P. A., Kuria, D. N., Kenduiywo, B."
+  venue: "American Journal of Geographic Information System 6(5), 187–200"
+  year: 2017
+  category: journal
+  doi: "10.5923/j.ajgis.20170605.03"
+
+- title: "Crop type mapping from a sequence of TerraSAR-X images with dynamic conditional random fields"
+  authors: "Kenduiywo, B., Bargiel, D., Soergel, U."
+  venue: "ISPRS Annals of Photogrammetry, Remote Sensing and Spatial Information Sciences III-7, 59–66"
+  year: 2016
+  category: journal
+  doi: "10.5194/isprsannals-III-7-59-2016"
+  note: "ISPRS Best Paper Award among Young Authors"
+
+- title: "Change detection based on persistent scatterer interferometry: A new method of monitoring building changes"
+  authors: "Yang, C. H., Kenduiywo, B., Soergel, U."
+  venue: "ISPRS Annals of Photogrammetry, Remote Sensing and Spatial Information Sciences III-7, 243–250"
+  year: 2016
+  category: journal
+  doi: "10.5194/isprsannals-III-7-243-2016"
+
+- title: "Spatial-temporal conditional random fields crop classification from TerraSAR-X images"
+  authors: "Kenduiywo, B., Bargiel, D., Soergel, U."
+  venue: "ISPRS Annals of Photogrammetry, Remote Sensing and Spatial Information Sciences II-3/W4, 79–86"
+  year: 2015
+  category: journal
+  doi: "10.5194/isprsannals-II-3-W4-79-2015"
+
+- title: "Detection of built-up area in optical and synthetic aperture radar images using conditional random fields"
+  authors: "Kenduiywo, B., Tolpekin, V., Stein, A."
+  venue: "Journal of Applied Remote Sensing 8(1), 083672"
+  year: 2014
+  category: journal
+  doi: "10.1117/1.JRS.8.083672"
+
+# ---------------- Reports, policy briefs and manuals -----------------
+- title: "Two Kenya counties advancing Kenya's third National Climate Change Action Plan goals (Outcome Impact Case Report)"
+  authors: "Sagliocco, L., Kenduiywo, B., Pacillo, G."
+  venue: "Alliance of Bioversity International & CIAT"
+  year: 2025
+  category: report
+  url: "https://hdl.handle.net/10568/174757"
+
+- title: "A training manual on inclusive approaches to climate change, agriculture, and peace"
+  authors: "Ministry of Agriculture and Livestock Development, CIAT, Kenya CSA Multi-Stakeholder Platform, JKUAT"
+  venue: "Training manual"
+  year: 2025
+  category: report
+  url: "https://hdl.handle.net/10568/152342"
+
+- title: "Resource and conflict mapping in Isiolo County, Kenya: Insights and recommendations from a gendered participatory GIS approach"
+  authors: "Paliwal, A., Kenduiywo, B., Korir, V., Galgallo, D., Pacillo, G., Galiè, A., Bullock, R., Whitbread, A."
+  venue: "International Livestock Research Institute"
+  year: 2024
+  category: report
+  url: "https://hdl.handle.net/10568/158387"
+
+- title: "Africa Climate Security Risk Assessment"
+  authors: "Rüttinger, L., Destrijcker, L., et al., Kenduiywo, B., et al."
+  venue: "adelphi research, Weathering Risk initiative"
+  year: 2024
+  category: report
+  url: "https://weatheringrisk.org/sites/default/files/document/240822_ACRA_long_small.pdf"
+
+- title: "Towards integrating climate security in the National Climate Change Action Plan (NCCAP) 2023–2027"
+  authors: "Kenduiywo, B., Korir, V. K., Chepngetich, B."
+  venue: "Alliance of Bioversity International & CIAT (policy brief)"
+  year: 2023
+  category: report
+  url: "https://hdl.handle.net/10568/131518"
+
+- title: "Spatial analysis: CGIAR Climate Security Observatory (methods paper)"
+  authors: "Achicanoy Estrella, H. A., Mendez, A. C., Ramirez Villegas, J. A., Kenduiywo, B."
+  venue: "CGIAR"
+  year: 2023
+  category: report
+  url: "https://hdl.handle.net/10568/131277"
+
+- title: "Climate change, peace and security in Africa (Policy Brief No. 14)"
+  authors: "Ettang, D., Belli, A., Caroli, G., et al., Kenduiywo, B., Wamukoya, G."
+  venue: "Africa Group of Negotiators Expert Support (AGNES)"
+  year: 2023
+  category: report
+  url: "https://agnesafrica.org/download/policy-brief-no-14-climate-change-peace-and-security-in-africa/"
+
+- title: "Climate security: Resilience, fragility and displacement in the borderlands of the Horn of Africa (policy brief)"
+  authors: "Kenduiywo, B., Denje, T., Maviza, G., Auma, S., Ogallo, L., Sagalla, K., Mwangi, K."
+  venue: "Alliance of Bioversity International & CIAT"
+  year: 2023
+  category: report
+
+# ---------------- Conference papers and presentations ----------------
+- title: "Mapping climate insecurity hotspots: Enhancing climate, peace and security decision making in East Africa and the Greater Horn of Africa"
+  authors: "Kenduiywo, B., Mendez, A., Liebig, T., Belli, A., Villa, V., Achicanoy, H., Pacillo, G., Läderach, P."
+  venue: "Conference on Shaping the Future of Climate Change Action Plans for Sustainable Development in Eastern Africa, Nairobi"
+  year: 2023
+  category: conference
+  url: "https://hdl.handle.net/10568/134672"
+
+- title: "Climate, peace, and security in fishery management: A participatory appraisal of Kenya's Lake Victoria fishery"
+  authors: "Medina Santa Cruz, L., Belli, A., Villa, V., Madurga Lopez, I., Kenduiywo, B., Pacillo, G., Läderach, P., Hellin, J., Sieber, S., Bonatti, M."
+  venue: "Conference on Shaping the Future of Climate Change Action Plans for Sustainable Development in Eastern Africa, Nairobi"
+  year: 2023
+  category: conference
+  url: "https://hdl.handle.net/10568/134757"
+
+- title: "Use of Earth observation based hybrid model to support national maize yield forecasts in East and Southern Africa"
+  authors: "Kenduiywo, B., Miller, S."
+  venue: "AGU Fall Meeting 2022, GC42E-0760"
+  year: 2022
+  category: conference
+  url: "https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1147638"
+
+- title: "Improving standardization and openness of agricultural data in East African region for sustainable development"
+  authors: "Wahome, A. M., Kenduiywo, B., Majambo, G. M., Koech, G., Kabatha, P., Mugo, R. M., Ndung'u, L., Oware, A. M., Otieno, S. O."
+  venue: "AGU Fall Meeting 2022, GC46A-05"
+  year: 2022
+  category: conference
+  url: "https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1150871"
+
+- title: "GAIINS: Making agricultural and climate risk insurance gender inclusive"
+  authors: "Koech, G., Adams, E. C., Wahome, A. M., West, D. K., Majambo, G. M., Mugo, R. M., Nnasuna, J., Kenduiywo, B."
+  venue: "AGU Fall Meeting 2022, GC15I-0542"
+  year: 2022
+  category: conference
+  url: "https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1144981"
+
+- title: "Intercomparison of Earth observation based crop yield forecasting models in Kenya"
+  authors: "Phalke, A., Anderson, E. R., Limaye, A. S., Davenport, F., Nakalembe, C. L., Sahajpal, R., Kenduiywo, B., Miller, S., Mishra, V., Adams, E. C., Patadia, F."
+  venue: "AGU Fall Meeting 2022, GC13A-08"
+  year: 2022
+  category: conference
+  url: "https://agu.confex.com/agu/fm22/meetingapp.cgi/Paper/1158178"
+
+- title: "Towards modelling of maize crop yield using UAV and Earth observation spectral fusion in the Kingdom of Eswatini"
+  authors: "Otieno, O., Kenduiywo, B., Ngondi, S., Macharia, D., Majambo, J., Koech, G., Wahome, A., Mugo, R."
+  venue: "AGU Fall Meeting 2021, B35C-1444"
+  year: 2021
+  category: conference
+  url: "https://agu.confex.com/agu/fm21/meetingapp.cgi/Paper/953418"
+
+- title: "Mapping coastal and mangrove forests under persistent cloud cover in Kwale, Kenya"
+  authors: "Kenduiywo, B., Mutua, F. N., Ndambiri, J. K., Mwaniki, M. W., Boit, M., Ngigi, T. G., Mwaura, J., Mutwiri, F. M., Maina, E. W., Kigomo, J. N."
+  venue: "AGU Fall Meeting 2018, Washington DC"
+  year: 2018
+  category: conference
+  url: "https://agu.confex.com/agu/fm18/meetingapp.cgi/Paper/381271"
+
+- title: "Tea health detection using object oriented classification in Kericho, Kenya"
+  authors: "Chepkoech, G., Kenduiywo, B."
+  venue: "AGU Fall Meeting 2018, Washington DC (poster)"
+  year: 2018
+  category: conference
+  url: "https://agu.confex.com/agu/fm18/meetingapp.cgi/Paper/405698"
+
+- title: "Application of radar to map coastal forests in Kwale, Kenya"
+  authors: "Kenduiywo, B., Ndambiri, J. K., Mutua, F. N., Maina, E. W., Mutwiri, F. M., Ngugi, J. K."
+  venue: "Forest Society of Kenya Conference, Kitui (poster)"
+  year: 2018
+  category: conference
+
+- title: "Seasonal crop type inventory mapping from multi-temporal TerraSAR-X images: A case study of Kitale"
+  authors: "Kenduiywo, B."
+  venue: "RCMRD International Conference: Space Touching Lives, Nairobi"
+  year: 2017
+  category: conference
+  url: "https://rcmrd.org/images/conf-proceedings/RIC_2017_Conference_Handbook.pdf"
+
+- title: "4D change detection based on persistent scatterer interferometry"
+  authors: "Yang, C. H., Kenduiywo, B., Soergel, U."
+  venue: "Proceedings of ICPR & PRRS, Cancún, Mexico"
+  year: 2016
+  category: conference
+  doi: "10.1109/PRRS.2016.7867016"
+
+- title: "Land-cover mapping using Landsat for sustainable greenhouse gas (GHG) inventory development"
+  authors: "Kenduiywo, B., Nduati, E. N., Mundia, C. N., Korme, T."
+  venue: "Global Geospatial Conference (GSDI 14), Addis Ababa"
+  year: 2013
+  category: conference
+
+- title: "A remote sensing-based approach to evaluation of trends and impacts of land surface changes in the Mara ecosystem"
+  authors: "Nduati, E., Mundia, C., Ngigi, M., Kenduiywo, B."
+  venue: "Global Geospatial Conference (GSDI 14), Addis Ababa"
+  year: 2013
+  category: conference
+
+- title: "Orthometric height determination using GPS to fast track development: A case study of Nairobi County, Kenya"
+  authors: "Kenduiywo, B., Odera, P., Hunja, E."
+  venue: "Global Geospatial Conference (GSDI 14), Addis Ababa"
+  year: 2013
+  category: conference
+
+- title: "Fuel station inventory mapping for data management and compliance enforcement"
+  authors: "Wahome, V., Kenduiywo, B."
+  venue: "ESRI Eastern Africa Education User Conference, Nairobi"
+  year: 2013
+  category: conference
+
+- title: "Detection of built-up area expansion in ASTER and SAR images using conditional random fields"
+  authors: "Kenduiywo, B., Tolpekin, V., Stein, A."
+  venue: "SPIE Image and Signal Processing for Remote Sensing XVIII"
+  year: 2012
+  category: conference
+  doi: "10.1117/12.965886"
+
+# ---------------- Data, models and software --------------------------
+- title: "Ground reference dataset for crop type mapping and monitoring in four districts of Rwanda"
+  authors: "Kenduiywo, B., Wahome, A., Ngondi, S., Chemutt, J., Marie, A. T., Ishimwe, S., Hategekimana, Y., Ndung'u, L., Golo, R., Ghosh, A."
+  venue: "Harvard Dataverse (dataset)"
+  year: 2025
+  category: data
+  doi: "10.7910/DVN/O7IDTD"
+
+- title: "Galileo pretrained remote sensing model: Rwanda crop type classification"
+  authors: "Kenduiywo, B., Chemut, J."
+  venue: "CGIAR / CIAT (model)"
+  year: 2025
+  category: data
+  url: "https://hdl.handle.net/10568/178176"
+
+- title: "Climate Security Observatory repository"
+  authors: "Achicanoy Estrella, H. A., Mendez, A. C., Kenduiywo, B."
+  venue: "CIAT (code)"
+  year: 2023
+  category: data
+  code: "https://github.com/CIAT-DAPA/african_crisis_observatory"
+
+- title: "luna: Tools for satellite remote sensing (Earth observation) data processing"
+  authors: "Ghosh, A., Mandel, A., Kenduiywo, B., Hijmans, R."
+  venue: "R package"
+  year: 2020
+  category: data
+  code: "https://rdrr.io/github/rspatial/luna/"
+
+- title: "agro: Agriculture data science helper functions"
+  authors: "Kenduiywo, B., Hijmans, R."
+  venue: "R package"
+  year: 2020
+  category: data
+  code: "https://rdrr.io/github/reagro/agro/"
+
+- title: "Livestock insurance (online tutorial)"
+  authors: "Kenduiywo, B., Ghosh, A., Hijmans, R."
+  venue: "reagro.org"
+  year: 2019
+  category: data
+  url: "https://www.reagro.org/cases/insurance/ibli/index.html"
+
+- title: "Crop mapping with satellite data (online tutorial)"
+  authors: "Kenduiywo, B."
+  venue: "reagro.org"
+  year: 2019
+  category: data
+  url: "https://www.reagro.org/tools/remote-sensing/crops.html"
+
+- title: "Processing MODIS data (online tutorial)"
+  authors: "Kenduiywo, B., Ghosh, A., Hijmans, R."
+  venue: "rspatial.org"
+  year: 2019
+  category: data
+  url: "https://rspatial.org/terra/modis/index.html"
+
+# ---------------- Theses and books -----------------------------------
+- title: "Spatial-temporal dynamic conditional random fields crop type mapping using radar images"
+  authors: "Kenduiywo, B."
+  venue: "Deutsche Geodätische Kommission (DGK), book edition of PhD thesis"
+  year: 2017
+  category: thesis
+
+- title: "Spatial-temporal dynamic conditional random fields crop type mapping using radar images (PhD thesis)"
+  authors: "Kenduiywo, B."
+  venue: "Technische Universität Darmstadt"
+  year: 2016
+  category: thesis
+  url: "http://tuprints.ulb.tu-darmstadt.de/5712/"
+
+- title: "Detection of built-up areas in SAR and ASTER images using conditional random fields (MSc thesis)"
+  authors: "Kenduiywo, B."
+  venue: "University of Twente, ITC"
+  year: 2012
+  category: thesis
+  url: "https://webapps.itc.utwente.nl/librarywww/papers_2012/msc/gfm/kenduiywo.pdf"
