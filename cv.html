@@ -1,0 +1,44 @@
+---
+layout: page
+title: Curriculum Vitae
+permalink: /cv/
+# The download button appears automatically once your PDF is saved at the
+# path given by "cv_pdf" in _config.yml (assets/files/Benson_Kenduiywo_CV.pdf).
+---
+
+{% assign cv_exists = false %}
+{% for f in site.static_files %}{% if f.path == site.cv_pdf %}{% assign cv_exists = true %}{% endif %}{% endfor %}
+
+<div class="cv-download">
+  {% if cv_exists %}
+    <a class="btn" href="{{ site.cv_pdf | relative_url }}">Download full CV (PDF)</a>
+  {% else %}
+    <p class="muted">A PDF version of my CV is available on request: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+  {% endif %}
+</div>
+
+<h2>Education</h2>
+<ul class="plain-list">
+  {% for e in site.data.education %}
+  <li><span class="when-inline">{{ e.years }}</span> <strong>{{ e.degree }}</strong>, {{ e.school }}{% if e.note %} · <em>{{ e.note }}</em>{% endif %}</li>
+  {% endfor %}
+</ul>
+
+<h2>Experience</h2>
+{% include experience-list.html %}
+
+<h2>Awards and honours</h2>
+<ul class="plain-list">
+  {% for a in site.data.awards %}
+  <li>{% if a.year != "" %}<span class="when-inline">{{ a.year }}</span> {% endif %}{{ a.text }}</li>
+  {% endfor %}
+</ul>
+
+<h2>Funding</h2>
+<p>Principal Investigator of over USD 600,000 in funded projects (P4G, Access to Finance Rwanda, Humanitarian OpenStreetMap Team), and contributor to further proposals worth more than USD 1 million.</p>
+
+<h2>Skills and languages</h2>
+<p><strong>Methods:</strong> Earth observation (Sentinel-1/2, Landsat, MODIS, TerraSAR-X), geospatial AI and machine learning, crop mapping and yield forecasting, crop simulation (DSSAT), spatial statistics, participatory GIS.<br>
+<strong>Tools:</strong> R (co-author of the <em>luna</em> and <em>agro</em> packages), Python, Google Earth Engine, QGIS, Linux/HPC, Git.<br>
+<strong>Languages:</strong> English (fluent), Kiswahili (fluent), German (intermediate, B2).<br>
+<strong>Affiliation:</strong> Full Member, Institution of Surveyors of Kenya (MISK).</p>

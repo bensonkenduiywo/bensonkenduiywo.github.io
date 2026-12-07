@@ -1,0 +1,59 @@
+# =====================================================================
+#  SITE SETTINGS  —  edit the values on the right of each colon.
+#  After saving, GitHub rebuilds the site automatically (1–2 minutes).
+#  Tip: leave a value empty ("") to hide that item on the site.
+# =====================================================================
+
+# --- Basic information ------------------------------------------------
+title: "Benson Kenduiywo"
+name: "Dr.-Ing. Benson Kenduiywo"
+tagline: "Geospatial AI · Earth Observation · Climate Resilience"
+position: "Spatial Data Scientist, Alliance of Bioversity International & CIAT"
+location: "Nairobi, Kenya"
+email: "bensonkemboi@gmail.com"
+description: >-
+  Geospatial data scientist working on Earth observation, GeoAI and climate
+  resilience for agriculture and food security in Africa.
+
+# Profile photo: put your photo in assets/img/ and change this file name.
+photo: "/assets/img/profile.jpg"
+
+# CV file: put your PDF in assets/files/ with exactly this name.
+cv_pdf: "/assets/files/Benson_Kenduiywo_CV.pdf"
+
+# --- Links shown under your photo (leave "" to hide one) ---------------
+links:
+  google_scholar: "https://scholar.google.com/citations?user=99BDr8wAAAAJ&hl=en"
+  github: "https://github.com/bensonkenduiywo"
+  linkedin: "https://www.linkedin.com/in/dr-ing-misk-benson-kenduiywo-1a218137/"
+  orcid: "https://orcid.org/0000-0002-8448-0499"
+  researchgate: "https://www.researchgate.net/profile/Benson-Kenduiywo"
+
+# --- Top navigation bar (order = order of tabs) ------------------------
+navigation:
+  - title: "Home"
+    url: "/"
+  - title: "Publications"
+    url: "/publications/"
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Teaching & Experience"
+    url: "/teaching/"
+  - title: "News"
+    url: "/news/"
+  - title: "CV"
+    url: "/cv/"
+
+# --- Technical settings (normally you do not need to change these) -----
+# For a site at https://bensonkenduiywo.github.io keep baseurl empty.
+# If the repository has another name (e.g. "website"), set baseurl: "/website".
+url: "https://bensonkenduiywo.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,40 @@
+---
+layout: default
+title: Home
+# HOME PAGE
+# - Your bio is in _includes/bio.md: edit it like a normal document.
+# - Photo, links and tagline are set in _config.yml.
+# - News comes from _data/news.yml; featured projects from _data/projects.yml (featured: true).
+---
+
+<div class="banner" aria-hidden="true"></div>
+
+<section class="hero">
+  <img class="portrait" src="{{ site.photo | relative_url }}" alt="Portrait of {{ site.name }}">
+  <div class="hero-text">
+    <p class="eyebrow">{{ site.tagline }}</p>
+    <h1>{{ site.name }}</h1>
+    <p class="position">{{ site.position }} · {{ site.location }}</p>
+    {% include social-links.html %}
+  </div>
+</section>
+
+<section class="bio">
+  {% capture bio %}{% include bio.md %}{% endcapture %}
+  {{ bio | markdownify }}
+</section>
+
+<section class="home-grid">
+  <div>
+    <h2>Recent news</h2>
+    {% include news-list.html limit=5 %}
+    <p><a class="more" href="{{ '/news/' | relative_url }}">All news →</a></p>
+  </div>
+  <div>
+    <h2>Featured projects</h2>
+    {% for p in site.data.projects %}{% if p.featured %}
+      {% include project-card.html project=p short=true %}
+    {% endif %}{% endfor %}
+    <p><a class="more" href="{{ '/projects/' | relative_url }}">All projects →</a></p>
+  </div>
+</section>

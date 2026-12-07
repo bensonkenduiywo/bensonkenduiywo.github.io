@@ -1,0 +1,24 @@
+---
+layout: page
+title: Projects & Research
+permalink: /projects/
+intro: "I work where Earth observation, AI and development policy meet: making satellite data useful for farmers, financiers and governments."
+# Themes come from _data/themes.yml and project cards from _data/projects.yml.
+---
+
+<h2>Research themes</h2>
+<div class="themes">
+  {% for t in site.data.themes %}
+  <div class="theme">
+    <h3>{{ t.title }}</h3>
+    <p>{{ t.text }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<h2>Selected projects</h2>
+<div class="cards">
+  {% for p in site.data.projects %}
+    {% include project-card.html project=p %}
+  {% endfor %}
+</div>
