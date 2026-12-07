@@ -12,8 +12,6 @@ permalink: /cv/
 <div class="cv-download">
   {% if cv_exists %}
     <a class="btn" href="{{ site.cv_pdf | relative_url }}">Download full CV (PDF)</a>
-  {% else %}
-    <p class="muted">A PDF version of my CV is available on request: <a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
   {% endif %}
 </div>
 
